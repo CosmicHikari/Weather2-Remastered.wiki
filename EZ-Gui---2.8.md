@@ -128,4 +128,69 @@ Valid Options:
 - **Off (Default)** - All radars will not display extra debugging information
 - **On** - All radars will display extra debugging information
 
+## Settings - Storms
+This category contains server side settings related to storms. This category is only available in single player and ops in multiplayer servers.
+
+![2023-06-15_07 45 43](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/b2034843-9028-42c8-a394-5745c713e5f3)
+![2023-06-15_07 45 58](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/0fafa69f-5474-4c31-b7d9-d276329b429d)
+
+#### Enable Tornados
+Changes whether tornados can spawn in the world.
+Valid Options:
+- **Off** - Tornados will not spawn
+- **On (Default)** - Tornados will spawn
+
+#### Enable Hurricanes
+Changes whether hurricanes can spawn in the world.
+Valid Options:
+- **Off** - Hurricanes will not spawn
+- **On (Default)** - Hurricanes will spawn
+
+#### Enable Sandstorms
+Changes whether sandstorms can spawn in the world.
+Valid Options:
+- **Off** - Sandstorms will not spawn
+- **On (Default)** - Sandstorms will spawn
+
+#### Frequency Of Storms
+Changes how often storms will spawn in your world
+Valid Options:
+- **Realistic** - Storms will have a 5% chance to spawn every two Minecraft hours
+- **Very Rare** - Storms will have a 10% chance to spawn every Minecraft hour
+- **Rare** - Storms will have a 15% chance to spawn every Minecraft hour
+- **Normal (Default)** - Storms will have a 30% chance to spawn every 750 ticks
+- **Common** - Storms have a 40% chance to spawn every 650 ticks, and can spawn up to 40 storms
+- **Very Common** - Storms have a 50% chance to spawn every 500 ticks, and can spawn up to 50 storms
+- **Oh No** - Storms have a 100% chance to spawn every 200 ticks, and can spawn up to 100 storms. Storm aiming is enabled.
+
+#### Storm Grab Blocks
+Changes whether tornados and hurricanes can grab blocks.
+Valid Options:
+- **Off** - Storms will not grab blocks
+- **On (Default)** - Storms will grab blocks
+
+#### Storms Grab Items
+Changes whether tornados and hurricanes can grab items on the ground.
+Valid Options:
+- **Off (Default)** - Storms will not grab items on the ground
+- **On** - Storms will grab items on the ground
+
+#### Storms Grab Mobs
+Changes whether tornados and hurricanes can grab animals and mobs.
+Valid Options:
+- **Off** - Storms will not grab entities
+- **On (Default)** - Storms will grab entities
+
+#### Storms Grab Players
+Changes whether tornados and hurricanes can grab players.
+Valid Options:
+- **Off** - Storms will not grab players
+- **On (Default)** - Storms will grab players
+
+#### Spawn Storms For Each Player
+Changes whether storms can spawn once per spawn tick, or multiple times for each player. This will greatly increase the chances for each player in the world to see storms and clouds when enabled.
+Valid Options:
+- **Off (Default)** - Storms can only spawn once per spawn tick
+- **On** - Storms can spawn multiple times for each player per spawn tick
+
 (Working on the next category)
