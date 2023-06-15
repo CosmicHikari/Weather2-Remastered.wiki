@@ -193,4 +193,15 @@ Valid Options:
 - **Off (Default)** - Storms can only spawn once per spawn tick
 - **On** - Storms can spawn multiple times for each player per spawn tick
 
-(Working on the next category)
+## Settings - Dimensions
+As of 2.8.5.8 and below, this category is bugged and will not work as intended. This category contains server side settings related to dimension rules for Weather2. This category is only available in single player and ops in multiplayer servers.
+
+![2023-06-15_07 46 12](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/d3178dd4-6101-440c-9beb-86182ea074cc)
+
+For every dimension in this category, two buttons will appear along side the name of the dimension to the right. The buttons being "**Weather On/Off**" and "**Effects On/Off**". If **Weather** is enabled, storms can spawn in that dimension and the wind system will be enabled for that dimension. If **Effects** is enabled, particle effects like rain, leaves, waterfalls, etc. can render in that dimension.
+
+In the name of the dimension, the dimension id will display behind the "**:>**" symbol.
+Default values are as follows:
+- **0, or Overworld** - Weather On, Effects On
+- **-1, or The Nether** - Weather Off, Effects Off
+- **1, or The End** - Weather Off, Effects Off
