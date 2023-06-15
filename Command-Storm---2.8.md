@@ -15,21 +15,21 @@ Uses of these commands is limited, but can be used to fix some issues that may h
 ## Storm - Create
 `/storm create` allows you to spawn any type of storm that weather2 provides. This includes clouds, rainstorms, thunderstorms, hurricanes, and even tornados. In this update, you have more customizability, allowing you to spawn things like EF3 firenados, gigantic EF1s, or even an EF6 and above!
 
-The overall format is as follows: `/storm create <Storm Type> <X Position> <Z Position> <Flags>`. You do not need to add coords to spawn a storm, but if you do provide coords, you must have X and Z inputted. Also, to add flags, or storm modifiers, you also have to have X and Z inputted.
+The overall format is as follows: `/storm create \<Storm Type> \<X Position> \<Z Position> \<Flags>`. You do not need to add coords to spawn a storm, but if you do provide coords, you must have X and Z inputted. Also, to add flags, or storm modifiers, you also have to have X and Z inputted.
 
 Valid flags are listed below:
 - **alwaysprogress** - The storm will ignore max stage and continue to progress
-- **direction=<#/north/south/east/west>** - Sets the storm's movement to move only in the specified angle or direction
+- **direction=\<#/north/south/east/west>** - Sets the storm's movement to move only in the specified angle or direction
 - **dontconvert** - The storm will not convert to a hurricane when over the ocean
 - **isfirenado** - The storm will be engulfed in flames, spreading fire and glowing red
 - **ishailing** - The storm will start with hail
 - **isnatural** - The storm will revert to a rainstorm and progress up to the specified storm type
 - **isviolent** - The storm will start violent, allowing it to reach 1 stage higher and spin faster
-- **name=<Word>** - Gives the storm a name that will appear on radar. Spaces are not supported
+- **name=\<Word>** - Gives the storm a name that will appear on radar. Spaces are not supported
 - **neverdissipate** - The storm will not die when it reaches the max stage, and will remain at that stage forever
-- **revives=<#>** - Sets the amount of times the storm can revive upon death up to the specified number
-- **size=<#>** - Sets the storm's size multiplier to the specified number. 1 = 1%
-- **speed=<#>** - Sets the storm's speed in which it will travel. This is in meters per tick I believe. 1 = Ender Dragon speed
+- **revives=\<#>** - Sets the amount of times the storm can revive upon death up to the specified number
+- **size=\<#>** - Sets the storm's size multiplier to the specified number. 1 = 1%
+- **speed=\<#>** - Sets the storm's speed in which it will travel. This is in meters per tick I believe. 1 = Ender Dragon speed
 
 Examples:
 - `/storm create ef1` - Creates an EF1 tornado at the player's coordinates 
