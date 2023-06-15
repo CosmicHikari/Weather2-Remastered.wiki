@@ -42,8 +42,8 @@ Examples:
 `/storm kill` is used both for killing storms and particles. Unfortunately there is no way to kill specific storms yet.
 
 Sub commands are as follows:
-- *all* - Kills all storms and sandstorms
-- *particles* - Kills all particles on your client
+- **all** - Kills all storms and sandstorms
+- **particles** - Kills all particles on your client
 
 ## Storm - Test
 Storm test is mainly used for development purposes. You may use these if you wish. Sub commands are as follows:
