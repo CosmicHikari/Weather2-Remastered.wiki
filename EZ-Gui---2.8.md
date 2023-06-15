@@ -1,0 +1,114 @@
+The EZ Config *(also known as EZ Config)* is a configuration gui designed for players who want a quicker and easier way to modify their settings for Weather2. To access the EZ Gui, enter any world of your choice, and pause the game. On the pause menu above "**Back To Game**", you can find a button labeled "**Weather2 EZ Config**". Press that button to enter the EZ Gui.
+
+![2023-06-15_07 42 30](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/38bbcf14-a221-4afe-9726-c5e96d600308)
+
+## Interface
+The EZ Gui at first glance will look like the image below.
+
+![2023-06-15_07 44 53](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/3b665d58-5b17-41bb-a0a1-2f3f33360084)
+
+The top of the screen is the title of the current page "**Weather2 EZ Settings - Graphics**". Below the title is four buttons labeled "**Graphics**", "**System**", "**Storms**", and "**Dimensions**". These are known as categories, and pressing any of the buttons will switch the page to that category.
+
+In the middle of the page is the list of settings. You can click any of the buttons to switch the setting. Each setting in the EZ Gui will change multiple variables in the advanced gui for you to get the results you may ask for. There may be multiple pages of settings to look for; indicated by the "**1/2**" at the bottom of the page. To move to the next page of settings, click on "**Next**". To back up one page, click on "**Last**".
+
+Also at the bottom is the "**Advanced Menu**" button. On older versions of Weather2 Remastered, this button may be obscured. To fix this, leave the gui -> pause the game again -> click "**Options...**" -> click "**Video Settings...**" -> and change "**GUI Scale**" down one scale. If it's on auto, switch it to large.
+
+Clicking on the advanced menu button will take you to the advanced gui. From there, you can fine tune each individual setting to your liking.
+
+Right of advanced menu is the final button labeled "**Save & Exit**". Clicking this will save your changes and exit the gui, putting you back in the game.
+
+Now, if you are on a multiplayer server, you will notice a few things: The advanced menu button may be gone, and all settings beyond the Graphics category is gone. This is because you need to be an admin to enter the advanced gui and categories beyond Graphics. Without op, you can only edit your client settings under Graphics. For those who have admin but these options are still gone, re-entering the gui or switching categories should reveal the features again.
+
+Any time you change categories, switch to the advanced gui, or click "**Save & Exit**", the gui will save your settings. You do not need to click the save button to save your settings. HOWEVER, your settings can be canceled if you press escape. Keep that in mind.
+
+## Settings - Graphics
+This category contains various client side settings that modify the visuals of Weather2. This category is available to all clients on a server, and in single player.
+
+![2023-06-15_07 44 53](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/3b665d58-5b17-41bb-a0a1-2f3f33360084)
+![2023-06-15_07 45 12](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/fdd52a8e-9459-4e50-8793-9c92a46c070a)
+
+#### Quality Of Clouds
+Changes how many cloud particles may spawn in all storms. This includes the wall cloud.
+Valid Options:
+- **Potato** - No cloud particles will spawn
+- **Very Low** - Cloud particles will rarely spawn
+- **Low** - Cloud particles will slowly spawn
+- **Medium (Default)** - Cloud particles will spawn at a normal rate
+- **High** - Cloud particles will spawn frequently
+- **Very High** - Cloud particles will spawn rapidly
+- **Yes** - Cloud particles will spawn every tick
+
+#### Quality Of Storms
+Changes how many storm particles may spawn in all storms. This includes the funnel cloud.
+Valid Options:
+- **Potato** - No storm particles will spawn
+- **Very Low** - Storm particles will rarely spawn
+- **Low** - Storm particles will slowly spawn
+- **Medium (Default)** - Storm particles will spawn at a normal rate
+- **High** - Storm particles will spawn frequently
+- **Very High** - Storm particles will spawn rapidly
+- **Yes** - Storm particles will spawn every tick
+
+#### Quality Of Precipitation
+Changes how much rain will spawn when under a raining storm. This also changes whether distant downfall could be seen
+Valid Options:
+- **Ultra** - No rain particles will spawn
+- **Very Low** - Vanilla rain particles will spawn
+- **Low (Default)** - Weather2 rain particles will spawn at a low rate
+- **Medium** - Weather2 rain particles will spawn at the normal rate, and distant downfall can be seen
+- **High** - Weather2 rain and distant downfall particles will spawn at an increased rate
+- **Very High** - Weather2 rain and distant downfall particles will spawn at a high rate
+- **Ultra** - Weather2 rain and distant downfall will blind the player with excessive particle spam
+
+#### Quality Of Effects
+Changes how many ambient particles will spawn in the environment around you.
+Valid Options:
+- **Potato** - No ambient particles will spawn
+- **Very Low** - Ambient particles will rarely spawn
+- **Low (Default)** - Ambient particles will slowly spawn
+- **Medium** - Ambient particles will spawn at a normal rate
+- **High** - Ambient particles will spawn frequently
+- **Very High** - Ambient particles will spawn rapidly
+- **Yes** - Ambient particles will fill the air
+
+#### Use Enhanced Fujita Scale
+Changes whether tornados on radar will use the Enhanced Fujita Scale (EF) or not. The Fujita Scale in Weather2 measures how big the funnel is, and the Enhanced Fujita Scale measures how fast the wind speeds are in a tornado. Use Enhanced Fujita Scale for the original Weather2 experience.
+Valid Options:
+- **Off (Default)** - Switches all radars to use the F scale
+- **On** - Switches all radars to use the EF scale
+
+#### Shader Compatability Mode
+Ignoring the typo, this changes three options in the config to allow for some shaders to work much better than before. Options labeled with "**(-)**" do not work very well as there isn't much that can be done to get the particles to look good. Options not labeled with it work perfectly fine with the mode on.
+Valid Options:
+- **Off (Default)** - Original settings for rendering is set
+- **Vanilla** - Fixes storm particles rendering behind water
+- **BSL/COMP** - BSL and Complementary Shaders compatibility mode
+- **Continuum (-)** - Continuum compatibility mode
+- **KUDA (-)** - KUDA Shaders compatibility mode
+- **SEUS** - SEUS compatibility mode
+- **SEUS Renew (-)** - SEUS Renewed compatibility mode
+- **SEUS Ultra** - SEUS Ultra compatibility mode
+- **Sildurs ED** - Sildurs Enhanced Default compatibility mode
+- **Sushi S (-)** - Sushi Shader compatibility mode
+- **SVS Lite (-)** - SVS Lite compatibility mode
+- **VPlus** - Vanilla Plus compatibility mode
+
+#### Enable Foliage Shaders
+Changes whether plants and vegetation move in the wind. This setting will reload your resources, and will freeze your game.
+Valid Options:
+- **Off (Default)** - Disables the foliage rendering system
+- **On** - Enables the foliage rendering system
+
+#### Extended Render Distance
+When enabled, pushes the skybox back to allow for storms to render much farther than your current render distance. Values higher than low will have a big performance impact as the particle limit is removed. This does work with mods that add LODs to terrain like Far Planes mod. **Does not work with optifine installed**.
+Valid Options:
+- **Off (Default)** - Disables the extended rendering system
+- **Lowest** - Particles will render 128 blocks away
+- **Very Low** - Particles will render 256 blocks away
+- **Low** - Particles will render 370 blocks away
+- **Medium** - Particles will render 512 blocks away
+- **High** - Particles will render 750 blocks away
+- **Very High** - Particles will render 1028 blocks away
+- **Ultra** - Particles will render 2300 blocks away
+
+(Working on the next category)
