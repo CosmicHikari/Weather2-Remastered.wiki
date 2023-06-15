@@ -1,6 +1,6 @@
 # General Information
 Potatos are potatos (To be added)
 # Version 2.8
-## Commands
+### Commands
 Tomatos (Also to be added)
 # Version 2.7
