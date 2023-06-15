@@ -111,4 +111,21 @@ Valid Options:
 - **Very High** - Particles will render 1028 blocks away
 - **Ultra** - Particles will render 2300 blocks away
 
+## Settings - System
+This category contains server side settings related to weather2's systems and mechanics. This category is only available in single player and ops in multiplayer servers.
+
+![2023-06-15_07 45 28](https://github.com/Mrbt0907/Weather2-Remastered/assets/50820746/3d8f5447-df5d-4f40-9661-996980fb1b6e)
+
+#### Enable Global Weather
+Changes whether overcast mode is enabled or not. Overcast mode forces storms to die when the entire world is not raining. Storms in this mode can only form when the world is raining.
+Valid Options:
+- **Off (Default)** - Storms may form at any time
+- **On** - Storms cannot form unless the world is raining
+
+#### Enable Extra Radar Information
+Changes whether all radars will display debugging information about all storms including clouds. This option will take a bit to update.
+Valid Options:
+- **Off (Default)** - All radars will not display extra debugging information
+- **On** - All radars will display extra debugging information
+
 (Working on the next category)
