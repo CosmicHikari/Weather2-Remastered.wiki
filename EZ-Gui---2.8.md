@@ -69,7 +69,7 @@ Valid Options:
 - **Medium** - Ambient particles will spawn at a normal rate
 - **High** - Ambient particles will spawn frequently
 - **Very High** - Ambient particles will spawn rapidly
-- **Yes** - Ambient particles will fill the air
+- **Ultra** - Ambient particles will fill the air
 
 #### Use Enhanced Fujita Scale
 Changes whether tornados on radar will use the Enhanced Fujita Scale (EF) or not. The Fujita Scale in Weather2 measures how big the funnel is, and the Enhanced Fujita Scale measures how fast the wind speeds are in a tornado. Use Enhanced Fujita Scale for the original Weather2 experience.
