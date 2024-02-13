@@ -52,7 +52,7 @@ Valid Options:
 #### Quality Of Precipitation
 Changes how much rain will spawn when under a raining storm. This also changes whether distant downfall could be seen
 Valid Options:
-- **Ultra** - No rain particles will spawn
+- **None** - No rain particles will spawn
 - **Very Low** - Vanilla rain particles will spawn
 - **Low (Default)** - Weather2 rain particles will spawn at a low rate
 - **Medium** - Weather2 rain particles will spawn at the normal rate, and distant downfall can be seen
