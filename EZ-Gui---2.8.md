@@ -61,9 +61,9 @@ Valid Options:
 - **Ultra** - Weather2 rain and distant downfall will blind the player with excessive particle spam
 
 #### Quality Of Effects
-Changes how many ambient particles will spawn in the environment around you.
+Changes how many ambient particles will spawn in the environment around you. Setting this to **Low** or greater will allow the screen to shake during tornadic activity and straight line winds.
 Valid Options:
-- **Potato** - No ambient particles will spawn
+- **None** - No ambient particles will spawn
 - **Very Low** - Ambient particles will rarely spawn
 - **Low (Default)** - Ambient particles will slowly spawn
 - **Medium** - Ambient particles will spawn at a normal rate
