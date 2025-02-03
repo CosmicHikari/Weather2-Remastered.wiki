@@ -16,7 +16,7 @@ Uses of these commands is limited, but can be used to fix some issues that may h
 ## Storm - Create
 `/storm create` allows you to spawn any type of storm that weather2 provides. This includes clouds, rainstorms, thunderstorms, hurricanes, and even tornados. In this update, you have more customizability, allowing you to spawn things like EF3 firenados, gigantic EF1s, or even an EF6 and above!
 
-The overall format is as follows: `/storm create \<Storm Type> \<X Position> \<Z Position> \<Flags>`. You do not need to add coords to spawn a storm, but if you do provide coords, you must have X and Z inputted. Also, to add flags, or storm modifiers, you also have to have X and Z inputted.
+The overall format is as follows: `/storm create <Storm Type> <X Position> <Z Position> <Flags>`. You do not need to add coords to spawn a storm, but if you do provide coords, you must have X and Z inputted. Also, to add flags, or storm modifiers, you also have to have X and Z inputted.
 
 Valid flags are listed below:
 - **alwaysprogress** - The storm will ignore max stage and continue to progress
