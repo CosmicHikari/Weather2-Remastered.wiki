@@ -1,5 +1,6 @@
 The `/storm` command is used to refresh certain configurations, create storms, kill storms and particles, and test certain features. This command does have tab completions, and has five sub commands that can be used.
 
+Notice: As of version 2.9, the command was renamed to `/weather2` .
 ## Storm - Config
 `/storm config` currently only allows you to refresh certain lists internally. Use this if you need to refresh the dimension list config, the block grab list, the block replace list, the storm stage list, the wind resistance list, or the sound system. Sub commands are as follows:
 - **all** - Refreshes all of the above lists
